@@ -2,7 +2,7 @@
 
 A modern web application for **Gupta Computer Class**, featuring course exploration, academic batch listings, enrollment inquiry forms, certificate generation & verification, and an admin dashboard.
 
-> **Live Website:** https://gupta-computer-class.vercel.app
+> **Live Website:** https://www.guptacomputerclass.com
 
 ## Features
 
