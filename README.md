@@ -1,60 +1,59 @@
-# Gupta Computer Class (Public Showcase)
+<div align="center">
 
-A modern web application for **Gupta Computer Class**, featuring course exploration, academic batch listings, enrollment inquiry forms, certificate generation & verification, and an admin dashboard.
+# Gupta Computer Class — Web Application
 
-> **Live Website:** https://www.guptacomputerclass.com
+Modern, responsive web platform for **Gupta Computer Class** — built with **React 19, TypeScript, Vite, Tailwind CSS, and Supabase** *(public sanitized showcase with no secrets or private history)*.
 
-## Features
+[![Live Site](https://img.shields.io/badge/Live_Demo-guptacomputerclass.com-f59e0b?style=for-the-badge&logo=vercel&logoColor=white)](https://www.guptacomputerclass.com)
+![React 19](https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-- **Course & Batch Explorer:** Browse courses, syllabi, and batch timings with interactive modals.
-- **Certificate Generation & Verification:** Generate downloadable certificates with QR verification codes and verify them online.
-- **Admin Dashboard:** Manage certificates, toggle certificate status (valid/revoked), and issue new records. (Supports Supabase or out-of-the-box `localStorage` demo mode.)
-- **Inquiry & Email Notifications:** Serverless `/api/send-email` endpoint powered by Resend with honeypot bot protection.
-- **Responsive UI & Dark Mode:** Built with React, TypeScript, Vite, Tailwind CSS, and Framer Motion.
+</div>
 
-## Tech Stack
+---
 
-- **Frontend:** React 19, TypeScript, Vite, Tailwind CSS, Framer Motion, Lucide Icons
-- **Backend / Services:** Vercel Serverless Functions (`api/send-email.ts`), Supabase (optional), Resend API
-- **Certificates:** `qrcode.react`, `html2canvas`, `jspdf`
+## Highlights
+- **Modern Frontend:** React 19 + TypeScript + Vite with responsive Tailwind CSS styling and Lucide icons.
+- **Smooth Motion UI:** Animated transitions and interactive components powered by `framer-motion`.
+- **Cloud Backend & API:** Supabase integration (`@supabase/supabase-js`) alongside serverless Vercel API routes (`api/`).
+- **Documents & Verification:** Built-in QR code support (`qrcode.react`) and PDF export (`jspdf`, `html2canvas`).
+- **Production Ready:** Deployed on Vercel with ESLint and strict TypeScript config.
 
-## Getting Started
+## Project Structure
 
-1. **Install dependencies:**
-   ```bash
-   npm install
-   ```
+```text
+gupta-computer-class-public/
+├── api/                 # Serverless API functions
+├── public/              # Static assets
+├── src/                 # React & TypeScript application source
+├── .env.example         # Environment variable template
+├── tailwind.config.js   # Tailwind CSS configuration
+├── vercel.json          # Vercel deployment configuration
+└── vite.config.ts       # Vite bundler configuration
+```
 
-2. **Configure environment variables:**
-   Copy `.env.example` to `.env` and fill in your values:
-   ```bash
-   cp .env.example .env
-   ```
+## Run Locally
 
-3. **Run development server:**
-   ```bash
-   npm run dev
-   ```
+```bash
+git clone https://github.com/raushanbr01raj-source/gupta-computer-class-public.git
+cd gupta-computer-class-public
+npm install
+cp .env.example .env
+npm run dev
+```
 
-4. **Build for production:**
-   ```bash
-   npm run build
-   ```
+### Scripts
 
-## Environment Variables
-
-See [`.env.example`](./.env.example) for the complete list of optional/required variables:
-
-| Variable | Description |
+| Command | Description |
 | --- | --- |
-| `VITE_SUPABASE_URL` | Supabase project URL (optional; falls back to demo `localStorage` mode) |
-| `VITE_SUPABASE_ANON_KEY` | Supabase anon/publishable key |
-| `VITE_ADMIN_PASSCODE` | Passcode for the Admin Portal (defaults to `demo1234` in demo mode) |
-| `VITE_ADMIN_EMAIL` | Admin notification & OTP email address |
-| `VITE_CONTACT_PHONE` | Contact phone displayed in email templates |
-| `RESEND_API_KEY` | Server-side Resend API key for `/api/send-email` |
-| `FROM_EMAIL` | Verified sender address for outbound emails |
+| `npm run dev` | Start Vite development server |
+| `npm run build` | Type-check (`tsc -b`) and build for production |
+| `npm run lint` | Run ESLint checks |
+| `npm run preview` | Preview production build locally |
 
-## Security Note
+---
 
-This is a sanitized public repository created with a fresh commit history. Sensitive credentials, environment files, local tooling (`node-env/`, `.vscode/`), and internal configuration are excluded.
+## Author
+**Raushan Raj** — [@raushanbr01raj-source](https://github.com/raushanbr01raj-source)
